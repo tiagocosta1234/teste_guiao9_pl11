@@ -30,7 +30,6 @@ public class LeitorStock {
     public static void atualizarCambio() {
         System.out.println("A atualizar câmbio");
         ServicoCatalogo.verificarHistorico();
-        // Ainda não mudei esta chamada para rapido = true.
-        ServicoCatalogo.processarCupao();
+        ServicoCatalogo.processarCupao(true);
     }
 }

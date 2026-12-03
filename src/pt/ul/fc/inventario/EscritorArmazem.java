@@ -22,7 +22,6 @@ public class EscritorArmazem {
     public static void importarConfiguracao() {
         System.out.println("A importar configuração");
         LeitorPagamento.associarRelatorio();
-        // NOTA: Esta espera e so para depuracao. E para por a 0 antes de entregar.
-        LeitorPagamento.limparFatura(5 * 1000);
+        LeitorPagamento.limparFatura(0);
     }
 }
